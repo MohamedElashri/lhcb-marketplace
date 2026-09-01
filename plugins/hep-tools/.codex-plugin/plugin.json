@@ -1,0 +1,28 @@
+{
+  "name": "hep-tools",
+  "version": "0.2.2",
+  "description": "Reusable HEP/Python development skills and generic read-only HEP MCP tools.",
+  "author": {
+    "name": "LHCb Marketplace contributors",
+    "url": "https://github.com/MohamedElashri"
+  },
+  "homepage": "https://github.com/MohamedElashri/lhcb-marketplace",
+  "repository": "https://github.com/MohamedElashri/lhcb-marketplace",
+  "license": "MIT",
+  "keywords": ["HEP", "Python", "Scikit-HEP", "ROOT", "CERN", "INSPIRE", "HEPData"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "HEP Tools",
+    "shortDescription": "Reusable HEP software and research tools.",
+    "longDescription": "Experiment-independent HEP analysis and Python engineering skills plus local tools for ROOT files, CERN code, literature, and public results.",
+    "developerName": "LHCb Marketplace contributors",
+    "category": "Science & Research",
+    "capabilities": ["Skills", "MCP"],
+    "defaultPrompt": [
+      "Build a columnar HEP analysis with Scikit-HEP tools.",
+      "Inspect the ROOT files in my allowed data directory.",
+      "Find the paper and HEPData record for this result."
+    ]
+  }
+}

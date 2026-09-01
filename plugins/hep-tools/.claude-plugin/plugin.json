@@ -1,0 +1,13 @@
+{
+  "name": "hep-tools",
+  "version": "0.2.2",
+  "description": "Reusable HEP/Python development skills and generic read-only HEP MCP tools.",
+  "author": {
+    "name": "LHCb Marketplace contributors",
+    "url": "https://github.com/MohamedElashri"
+  },
+  "homepage": "https://github.com/MohamedElashri/lhcb-marketplace",
+  "repository": "https://github.com/MohamedElashri/lhcb-marketplace",
+  "license": "MIT",
+  "keywords": ["HEP", "Python", "Scikit-HEP", "ROOT", "CERN", "INSPIRE", "HEPData"]
+}

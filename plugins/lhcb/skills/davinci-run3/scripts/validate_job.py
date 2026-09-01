@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.11"
+# dependencies = ["pyyaml>=6,<7"]
+# ///
 """Statically validate the structure of a modern Run 3 DaVinci job."""
 
 from __future__ import annotations

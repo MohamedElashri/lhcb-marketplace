@@ -1,0 +1,58 @@
+{
+  "mcpServers": {
+    "cerngitlab": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--python",
+        "3.12",
+        "--from",
+        "cerngitlab-mcp==0.3.0",
+        "cerngitlab-mcp",
+        "--mode",
+        "stdio"
+      ]
+    },
+    "root": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--python",
+        "3.12",
+        "--from",
+        "root-mcp==0.3.0",
+        "root-mcp",
+        "--data-path",
+        "${ROOT_MCP_DATA_PATH}",
+        "--allowed-root",
+        "${ROOT_MCP_DATA_PATH}",
+        "--mode",
+        "core",
+        "--log-level",
+        "WARNING"
+      ]
+    },
+    "inspirehep": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--python",
+        "3.12",
+        "--from",
+        "inspirehep-mcp==0.2.0",
+        "inspirehep-mcp"
+      ]
+    },
+    "hepdata": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--python",
+        "3.12",
+        "--from",
+        "hepdata-mcp==0.2.0",
+        "hepdata-mcp"
+      ]
+    }
+  }
+}

@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.11"
+# dependencies = ["uproot>=5.6,<6"]
+# ///
 """Verify a FunTuple ROOT tree, entry count, and required branches."""
 
 from __future__ import annotations
