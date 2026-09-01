@@ -11,6 +11,8 @@ The marketplace deliberately has only two plugins:
 | `lhcb` | Focused LHCb Run 3 skills for the software environment, DaVinci, and FunTuple |
 | `hep-tools` | Generic HEP/Python development skills and read-only tools for ROOT, CERN GitLab, INSPIRE, and HEPData |
 
+Browse the complete linked inventory in the [skill catalog](SKILLS.md).
+
 ## Installation
 
 Install the focused LHCb plugin, then optionally add the generic HEP tools:
