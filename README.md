@@ -17,14 +17,28 @@ Browse the complete linked inventory in the [skill catalog](SKILLS.md).
 
 Install the focused LHCb plugin, then optionally add the generic HEP tools:
 
+### Claude Code
+
+```bash
+claude plugin marketplace add MohamedElashri/lhcb-marketplace
+claude plugin install lhcb@lhcb-marketplace
+claude plugin install hep-tools@lhcb-marketplace  # optional
+```
+
+Start a new Claude Code session after installation.
+
+### Codex CLI
+
 ```bash
 codex plugin marketplace add MohamedElashri/lhcb-marketplace
 codex plugin add lhcb@lhcb-marketplace
 codex plugin add hep-tools@lhcb-marketplace  # optional
 ```
 
-See the [client setup guide](docs/clients.md) for tested Codex CLI, Claude Code,
-Cursor, local-clone, update, MCP, and portable Agent Plugins instructions.
+Start a new Codex session after installation.
+
+See the [client setup guide](docs/clients.md) for local-clone, update, MCP, and
+compatible-client details.
 
 ## LHCb skills
 
